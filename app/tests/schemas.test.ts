@@ -88,4 +88,8 @@ describe("recipe generation input", () => {
       false,
     );
   });
+
+  it("accepts a single valid ingredient", () => {
+    expect(GenerateBody.safeParse({ ingredients: ["a"] }).success).toBe(true);
+  });
 });
